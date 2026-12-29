@@ -1,0 +1,53 @@
+// Vibe coded with Anthropic Claude. Key layout verified on real hardware by a human (OpenDeck and Companion).
+import type { StreamDockModelDefinition } from './list.js'
+
+export const YoloDeckDefinition: StreamDockModelDefinition = {
+	productName: 'YoloLiv YoloDeck',
+	iconRotation: 180,
+	packetSize: 512,
+	hasNoLeds: true,
+	hasNoHeartbeat: true,
+	hasSerialWrites: true,
+	vendorless: true,
+	usbIds: [
+		{
+			vendorId: 0x5500,
+			productIds: [0x1001],
+		},
+	],
+
+	inputs: [
+		{ type: 'button', id: 0x01, row: 0, column: 0, name: 'Button 1' },
+		{ type: 'button', id: 0x02, row: 0, column: 1, name: 'Button 2' },
+		{ type: 'button', id: 0x03, row: 0, column: 2, name: 'Button 3' },
+		{ type: 'button', id: 0x04, row: 0, column: 3, name: 'Button 4' },
+		{ type: 'button', id: 0x05, row: 0, column: 4, name: 'Button 5' },
+		{ type: 'button', id: 0x06, row: 1, column: 0, name: 'Button 6' },
+		{ type: 'button', id: 0x07, row: 1, column: 1, name: 'Button 7' },
+		{ type: 'button', id: 0x08, row: 1, column: 2, name: 'Button 8' },
+		{ type: 'button', id: 0x09, row: 1, column: 3, name: 'Button 9' },
+		{ type: 'button', id: 0x0a, row: 1, column: 4, name: 'Button 10' },
+		{ type: 'button', id: 0x0b, row: 2, column: 0, name: 'Button 11' },
+		{ type: 'button', id: 0x0c, row: 2, column: 1, name: 'Button 12' },
+		{ type: 'button', id: 0x0d, row: 2, column: 2, name: 'Button 13' },
+		{ type: 'button', id: 0x0e, row: 2, column: 3, name: 'Button 14' },
+		{ type: 'button', id: 0x0f, row: 2, column: 4, name: 'Button 15' },
+	],
+	outputs: [
+		{ type: 'lcd', id: 0x0b, row: 0, column: 0, name: 'LCD 1', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x0c, row: 0, column: 1, name: 'LCD 2', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x0d, row: 0, column: 2, name: 'LCD 3', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x0e, row: 0, column: 3, name: 'LCD 4', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x0f, row: 0, column: 4, name: 'LCD 5', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x06, row: 1, column: 0, name: 'LCD 6', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x07, row: 1, column: 1, name: 'LCD 7', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x08, row: 1, column: 2, name: 'LCD 8', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x09, row: 1, column: 3, name: 'LCD 9', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x0a, row: 1, column: 4, name: 'LCD 10', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x01, row: 2, column: 0, name: 'LCD 11', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x02, row: 2, column: 1, name: 'LCD 12', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x03, row: 2, column: 2, name: 'LCD 13', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x04, row: 2, column: 3, name: 'LCD 14', resolutionx: 85, resolutiony: 85 },
+		{ type: 'lcd', id: 0x05, row: 2, column: 4, name: 'LCD 15', resolutionx: 85, resolutiony: 85 },
+	],
+}
