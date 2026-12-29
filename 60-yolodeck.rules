@@ -1,0 +1,2 @@
+SUBSYSTEM=="usb", ATTRS{idVendor}=="5500", ATTRS{idProduct}=="1001", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="5500", ATTRS{idProduct}=="1001", TAG+="uaccess"
