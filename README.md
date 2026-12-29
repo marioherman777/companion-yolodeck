@@ -4,7 +4,7 @@ Use the YoloLiv YoloDeck (USB `5500:1001`, 15 LCD keys) with [Bitfocus Companion
 
 This is a fork of [companion-surface-mirabox-stream-dock](https://github.com/bitfocus/companion-surface-mirabox-stream-dock) with YoloDeck support added. Unofficial, not affiliated with YoloLiv or Bitfocus. Built together with AI (Anthropic Claude): the idea, the testing on real hardware and the troubleshooting are human, much of the code is AI-written.
 
-## Status: experimental
+## Status
 
 - Tested on Linux (Nobara 44, Companion 5.1.5): key images, orientation, key press and release, page switching
 - The final version has had only short testing (several minutes of heavy key tapping), no long-running or live event use
@@ -26,7 +26,7 @@ The workaround reduces the problem but cannot guarantee it never happens. The ca
 
 These steps were tried once on Linux with fresh Companion settings (the udev rule was already in place).
 
-1. Download `companion-yolodeck-v0.1.0.tgz` from Releases and extract it into an empty folder, for example `~/companion-dev-modules` (you get a `pkg` folder inside it)
+1. Download `companion-yolodeck-v0.1.0.zip` or `companion-yolodeck-v0.1.0.tgz` (same content) from Releases and extract it into an empty folder, for example `~/companion-dev-modules` (you get a `pkg` folder inside it)
 2. Linux only: get [60-yolodeck.rules](60-yolodeck.rules) and run `sudo cp 60-yolodeck.rules /etc/udev/rules.d/ && sudo udevadm control --reload-rules && sudo udevadm trigger`, then replug the device
 3. In the small Companion **launcher** window (not the web page): cog icon, **Developer** section, turn on **Enable Developer Modules** and set **Developer Modules Path** to that folder. Without this you only get the store version, which does not know the YoloDeck
 4. In the Companion setup wizard, or later in the button settings, use a grid of 3 rows and 5 columns. Then, in Companion: Surfaces, add the **Mirabox Stream Dock** integration and set its module version to **Dev**
